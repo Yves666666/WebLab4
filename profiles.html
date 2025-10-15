@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profiles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Global styles and font definitions */
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f8f9fa; /* A slightly different light background */
+            color: #343a40;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Main page container for centering content */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        
+        /* Main page title */
+        h1 {
+            font-family: 'Merriweather', serif;
+            text-align: center;
+            color: #0056b3; /* A blue theme color */
+            margin-bottom: 40px;
+        }
+        /* Styling for each user profile card */
+        .profile {
+            background-color: #ffffff;
+            border-left: 5px solid #007bff; /* Add a colored accent border */
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease; /* Smooth transition for all properties */
+        }
+        
+        /* Interactive hover effect for the cards */
+        .profile:hover {
+            border-left-color: #0056b3; /* Darken the accent border on hover */
+            transform: scale(1.02); /* Slightly enlarge the card on hover */
+        }
+
+        /* User name title */
+        .profile h2 {
+            font-family: 'Merriweather', serif;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee; /* Add a subtle separator line */
+            padding-bottom: 10px;
+        }
+
+        /* Profile information rows */
+        .profile p {
+            margin: 8px 0;
+            font-size: 16px;
+            color: #495057;
+        }
+
+        /* Styling for the labels (e.g., "Email:") */
+        .profile p strong {
+            color: #343a40;
+            min-width: 120px; /* Align the labels */
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>User Profiles</h1>
+        <div id="profile-container"></div>
+    </div>
+    
+    <script src="profiles.js"></script>
+</body>
+</html>
